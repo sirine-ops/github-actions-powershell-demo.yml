@@ -10,10 +10,11 @@ jobs:
     runs-on: windows-latest
 
     steps:
-    - name: Checkout code
-      uses: actions/checkout@v2
+      - name: Checkout code
+        uses: actions/checkout@v4
 
-    - name: Run PowerShell script
-      shell: pwsh
-      run: |
-        .\script.ps1
+      - name: Run PowerShell script
+        shell: pwsh
+        run: |
+          ./script.ps1
+
